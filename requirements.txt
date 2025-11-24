@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+google-genai
+openai
+youtube-transcript-api
+pypdf
+pandas
+openpyxl
